@@ -1,0 +1,15 @@
+{
+  "name": "bufo-imessage-stickers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-coded-imessage-app.mjs --limit=80",
+    "build:template": "node scripts/build-from-remixz-template.mjs --limit=120",
+    "build:coded": "node scripts/generate-coded-imessage-app.mjs --limit=80",
+    "build:catalog": "node scripts/generate-sticker-pack.mjs --grid-size small --limit 120",
+    "build:full-small": "node scripts/generate-sticker-pack.mjs --grid-size small",
+    "build:regular": "node scripts/generate-sticker-pack.mjs --grid-size regular",
+    "clean": "node scripts/generate-sticker-pack.mjs --clean-only"
+  }
+}

@@ -1,0 +1,83 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		7C51E766B044BB2DAB7242EE /* StickerPackExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 9E87C5B2D80C3638BEF7205E /* StickerPackExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D4584203CFB8B614E8598D0E /* BufoStickersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5142E98C7FEEF0DFBD99C73 /* BufoStickersApp.swift */; };
+		C60DE381534E6917BCCCD0A4 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B22DBA34B515C0EDCBE188F0 /* Images.xcassets */; };
+		78E87C610E5E216DF0CDEE43 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FB18F2B2F57EC99208AF774 /* Assets.xcassets */; };
+		0FE7F573944C3731003B2401 /* StickerAssets in Resources */ = {isa = PBXBuildFile; fileRef = CA31EE0FDBEA0782E80F24CE /* StickerAssets */; };
+		1E7CFF39374116D655C83A4B /* stickers.json in Resources */ = {isa = PBXBuildFile; fileRef = 5C4AD20DCE3CC9D65AE7C649 /* stickers.json */; };
+		465D9C9B820957FD93E96630 /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1C0E7AFEBC06E7061C7EFA3E /* MainInterface.storyboard */; };
+		4761B22F0BEAF7B6DACC0B84 /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D529F94F2126EC38373EF4B /* MessagesViewController.swift */; };
+		2A0BE20870BA10E8CB6156E3 /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2409577231E8C64681B5316F /* Messages.framework */; };
+/* End PBXBuildFile section */
+/* Begin PBXContainerItemProxy section */
+		B95D124E91386BAF4CFB69D9 = {isa = PBXContainerItemProxy; containerPortal = 7573E800D0767A77A053643D; proxyType = 1; remoteGlobalIDString = E50DE3EE5736F37D5F23B6F9; remoteInfo = StickerPackExtension; };
+/* End PBXContainerItemProxy section */
+/* Begin PBXCopyFilesBuildPhase section */
+		60529FCE09220A8A9CB1B744 = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (7C51E766B044BB2DAB7242EE /* StickerPackExtension.appex in Embed App Extensions */,); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXCopyFilesBuildPhase section */
+/* Begin PBXFileReference section */
+		8CBC847FC46A313859055E56 /* BufoStickers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BufoStickers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E87C5B2D80C3638BEF7205E /* StickerPackExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StickerPackExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B22DBA34B515C0EDCBE188F0 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = BufoStickers/Images.xcassets; sourceTree = "<group>"; };
+		B5142E98C7FEEF0DFBD99C73 /* BufoStickersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BufoStickers/BufoStickersApp.swift; sourceTree = "<group>"; };
+		8FB18F2B2F57EC99208AF774 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = StickerPackExtension/Assets.xcassets; sourceTree = "<group>"; };
+		CA31EE0FDBEA0782E80F24CE /* StickerAssets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = StickerPackExtension/StickerAssets; sourceTree = "<group>"; };
+		5C4AD20DCE3CC9D65AE7C649 /* stickers.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = StickerPackExtension/stickers.json; sourceTree = "<group>"; };
+		1C0E7AFEBC06E7061C7EFA3E /* MainInterface.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = StickerPackExtension/Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		5D529F94F2126EC38373EF4B /* MessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerPackExtension/MessagesViewController.swift; sourceTree = "<group>"; };
+		D2715E7CFE0A457A80BDA058 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = BufoStickers/Info.plist; sourceTree = "<group>"; };
+		F5A8AA487F521C00E31A934B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = StickerPackExtension/Info.plist; sourceTree = "<group>"; };
+		2409577231E8C64681B5316F /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		2EA43D784183D892ED85E73E = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (2A0BE20870BA10E8CB6156E3 /* Messages.framework in Frameworks */,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		2562BAE97DBA030E081E1133 = {isa = PBXGroup; children = (8935F881D3EA816897701457, EE01CE6A973348EEFED8D045, 702EA15D19EC491356612333, 32E21FC777F89BA001DFC84B); sourceTree = "<group>"; };
+		8935F881D3EA816897701457 /* BufoStickers */ = {isa = PBXGroup; children = (B5142E98C7FEEF0DFBD99C73, B22DBA34B515C0EDCBE188F0, D2715E7CFE0A457A80BDA058); path = BufoStickers; sourceTree = "<group>"; };
+		EE01CE6A973348EEFED8D045 /* StickerPackExtension */ = {isa = PBXGroup; children = (5D529F94F2126EC38373EF4B, 1C0E7AFEBC06E7061C7EFA3E, 8FB18F2B2F57EC99208AF774, CA31EE0FDBEA0782E80F24CE, 5C4AD20DCE3CC9D65AE7C649, F5A8AA487F521C00E31A934B); path = BufoStickers; sourceTree = "<group>"; };
+		702EA15D19EC491356612333 /* Frameworks */ = {isa = PBXGroup; children = (2409577231E8C64681B5316F); name = Frameworks; sourceTree = "<group>"; };
+		32E21FC777F89BA001DFC84B /* Products */ = {isa = PBXGroup; children = (8CBC847FC46A313859055E56, 9E87C5B2D80C3638BEF7205E); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		5D04DD156037C9E02C39C601 /* BufoStickers */ = {isa = PBXNativeTarget; buildConfigurationList = 412DC996A6E787F81D82253D; buildPhases = (72B1DDC56BEAE7AF7F85234B, 8B0E723282D8328116D8EB52, 60529FCE09220A8A9CB1B744); buildRules = (); dependencies = (C3DC3BE41EEA2B32E6BB1EA9); name = BufoStickers; productName = BufoStickers; productReference = 8CBC847FC46A313859055E56; productType = "com.apple.product-type.application.messages"; };
+		E50DE3EE5736F37D5F23B6F9 /* StickerPackExtension */ = {isa = PBXNativeTarget; buildConfigurationList = B500900D6D305F040627E2BE; buildPhases = (C2C18810E92231D2F46AF352, 2EA43D784183D892ED85E73E, C0B7BC1629948BFF9B7A319F); buildRules = (); dependencies = (); name = StickerPackExtension; productName = StickerPackExtension; productReference = 9E87C5B2D80C3638BEF7205E; productType = "com.apple.product-type.app-extension.messages"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		7573E800D0767A77A053643D /* Project object */ = {isa = PBXProject; attributes = {LastSwiftUpdateCheck = 2660; LastUpgradeCheck = 2660; ORGANIZATIONNAME = "James Wu"; TargetAttributes = {5D04DD156037C9E02C39C601 = {CreatedOnToolsVersion = 26.6; DevelopmentTeam = 8DN686K877; ProvisioningStyle = Automatic;}; E50DE3EE5736F37D5F23B6F9 = {CreatedOnToolsVersion = 26.6; DevelopmentTeam = 8DN686K877; ProvisioningStyle = Automatic;};};}; buildConfigurationList = 81CDC95022A9655F21FC2681; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 2562BAE97DBA030E081E1133; productRefGroup = 32E21FC777F89BA001DFC84B; projectDirPath = ""; projectRoot = ""; targets = (5D04DD156037C9E02C39C601, E50DE3EE5736F37D5F23B6F9); };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		8B0E723282D8328116D8EB52 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (C60DE381534E6917BCCCD0A4); runOnlyForDeploymentPostprocessing = 0; };
+		C0B7BC1629948BFF9B7A319F = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (78E87C610E5E216DF0CDEE43, 465D9C9B820957FD93E96630, 0FE7F573944C3731003B2401, 1E7CFF39374116D655C83A4B); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		72B1DDC56BEAE7AF7F85234B = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		C2C18810E92231D2F46AF352 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (4761B22F0BEAF7B6DACC0B84); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXTargetDependency section */
+		C3DC3BE41EEA2B32E6BB1EA9 = {isa = PBXTargetDependency; target = E50DE3EE5736F37D5F23B6F9; targetProxy = B95D124E91386BAF4CFB69D9; };
+/* End PBXTargetDependency section */
+/* Begin XCBuildConfiguration section */
+
+		7871E984A4F54D02DA330D37 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES;}; name = Debug; };
+		E789FE2F69250CE6FB4EFA79 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 15.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; VALIDATE_PRODUCT = YES;}; name = Release; };
+		241DE9FFAA39A7A1641C3F77 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 8DN686K877; INFOPLIST_FILE = BufoStickers/BufoStickers/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.jameswu.BufoStickersDirect; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug; };
+		38005808794D224D8221D923 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 8DN686K877; INFOPLIST_FILE = BufoStickers/BufoStickers/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.jameswu.BufoStickersDirect; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release; };
+		260224A16AAF83180806EE14 = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon"; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 8DN686K877; INFOPLIST_FILE = BufoStickers/StickerPackExtension/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"); PRODUCT_BUNDLE_IDENTIFIER = com.jameswu.BufoStickersDirect.MessagesExtension; PRODUCT_MODULE_NAME = StickerPackExtension; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug; };
+		AB8A709F21220D6BE095702B = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon"; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = 8DN686K877; INFOPLIST_FILE = BufoStickers/StickerPackExtension/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"); PRODUCT_BUNDLE_IDENTIFIER = com.jameswu.BufoStickersDirect.MessagesExtension; PRODUCT_MODULE_NAME = StickerPackExtension; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release; };
+
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		81CDC95022A9655F21FC2681 = {isa = XCConfigurationList; buildConfigurations = (7871E984A4F54D02DA330D37, E789FE2F69250CE6FB4EFA79); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		412DC996A6E787F81D82253D = {isa = XCConfigurationList; buildConfigurations = (241DE9FFAA39A7A1641C3F77, 38005808794D224D8221D923); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B500900D6D305F040627E2BE = {isa = XCConfigurationList; buildConfigurations = (260224A16AAF83180806EE14, AB8A709F21220D6BE095702B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 7573E800D0767A77A053643D;
+}

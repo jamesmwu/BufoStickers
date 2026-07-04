@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+build/
+reports/*.log
+assets/raw/
+assets/processed/
+/StickerPackExtension/
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
+*.xcbkptlist

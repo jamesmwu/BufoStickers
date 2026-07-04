@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-07-04T00:41:01.659Z",
+  "projectName": "BufoStickers",
+  "displayName": "Bufo Stickers",
+  "bundleId": "com.jameswu.BufoStickers",
+  "extensionBundleId": "com.jameswu.BufoStickers.StickerPackExtension",
+  "gridSize": "small",
+  "targetPixels": 300,
+  "maxStickerBytes": 512000,
+  "sourceZip": "/Users/jameswu/Desktop/bufos.zip",
+  "sourceCount": 120,
+  "stickerCount": 120,
+  "staticCount": 120,
+  "animatedCount": 0,
+  "skipped": [],
+  "oversized": [],
+  "warnings": []
+}
